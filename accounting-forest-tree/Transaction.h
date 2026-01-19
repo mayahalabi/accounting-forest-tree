@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------------------
   File: Transaction.h
-  Authors: Mira Mheish, Reem El Hassan, Maya Halabi
+  Authors: Maya Halabi
   Project: Lebanese Financial Accounts System
   Description:
       Defines the Transaction class, which represents a single accounting
@@ -158,5 +158,6 @@ public:
          - Returns reference to out.
     ------------------------------------------------------------------------*/
 };
+
 
 #endif // TRANSACTION_H

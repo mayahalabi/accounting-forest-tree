@@ -1,0 +1,26 @@
+Detailed report for account 9 - INTERNAL MANAGEMENT ACCOUNTS
+
+9 - INTERNAL MANAGEMENT ACCOUNTS | Balance: 3474
+  91 - INTERNAL COST CENTERS | Balance: -255
+    911 - PRODUCTION COST CENTER | Balance: -488
+      9111 - Labor cost allocation | Balance: 0
+      9112 - Machine usage allocation | Balance: 200
+        JV #0 -> Amount: 500, Type: Credit, Note: Machine-hours allocation
+    912 - ADMINISTRATIVE COST CENTER | Balance: 456
+      9121 - Office supply allocation | Balance: 289
+        JV #0 -> Amount: 200, Type: Debit, Note: Office supplies usage
+      9122 - Internal services allocation | Balance: 50
+  92 - INTERNAL TRANSFERS | Balance: 3000
+    921 - Department transfers | Balance: 34
+      9211 - Production | Balance: 134
+      9212 - Sales | Balance: 0
+    922 - Cost reallocations | Balance: 3123
+      9221 - Overhead reallocation | Balance: 3543
+        JV #0 -> Amount: 3000, Type: Debit, Note: Overhead reallocation for Q1
+      9222 - Administrative reallocation | Balance: 76
+  93 - BUDGET VARIANCES | Balance: 750
+    931 - Material variance | Balance: 1523
+      JV #0 -> Amount: 1500, Type: Debit, Note: Material cost variance adjustment
+    932 - Labor variance | Balance: -750
+      JV #0 -> Amount: 750, Type: Credit, Note: Monthly payroll variance correction
+    933 - Overhead variance | Balance: 1

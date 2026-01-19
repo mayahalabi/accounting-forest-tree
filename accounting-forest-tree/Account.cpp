@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------------------
   File: Account.cpp
-  Authors: Maya Halabi, Reem El Hassan, Mira Mheish
+  Authors: Maya Halabi
   Project: Lebanese Financial Accounts System
   Description:
       Implements methods of the Account class including balance management,
@@ -222,4 +222,5 @@ bool Account::removeTransaction(size_t index, Transaction& removed) {
     removed = jvs[index];
     jvs.erase(jvs.begin() + index);
     return true;
+
 }

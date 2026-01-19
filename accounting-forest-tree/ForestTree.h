@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------------------
   File: ForestTree.h
-  Authors: Mira Mheish, Maya Halabi, Reem El Hassan
+  Authors: Maya Halabi
   Project: Lebanese Financial Accounts System
   Description:
       Declares the ForestTree class which models the hierarchical Lebanese
@@ -352,5 +352,6 @@ public:
           is written to it using indentation to reflect levels.
     -----------------------------------------------------------------------*/
 };
+
 
 #endif // FORESTTREE_H

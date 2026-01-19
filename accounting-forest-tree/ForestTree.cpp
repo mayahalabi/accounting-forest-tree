@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------------------
   File: ForestTree.cpp
-  Authors: Reem El Hassan, Mira Mheish, Maya Halabi
+  Authors: Maya Halabi
   Project: Lebanese Financial Accounts System
   Description:
       Implements the ForestTree class including all recursive tree operations:
@@ -594,4 +594,5 @@ void ForestTree::printForestToDatedFile() const {
 
     out.close();
     cout << "Forest printed to file: " << filename << "\n";
+
 }

@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------------------
   File: Transaction.cpp
-  Authors: Reem El Hassan, Mira Mheish, Maya Halabi
+  Authors: Maya Halabi
   Project: Lebanese Financial Accounts System
   Description:
       Implements all functions of the Transaction class including constructors,
@@ -197,4 +197,5 @@ ostream& operator<<(ostream& out, const Transaction& tr) {
         << ((tr.type == 'D' || tr.type == 'd') ? "Debit" : "Credit")
         << ", Note: " << tr.note;
     return out;
+
 }

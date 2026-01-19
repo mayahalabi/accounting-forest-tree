@@ -1,6 +1,6 @@
 /*------------------------------------------------------------------------------
   File: Account.h
-  Authors: Maya Halabi, Reem El Hassan, Mira Mheish
+  Authors: Maya Halabi
   Project: Lebanese Financial Accounts System
   Description:
       Defines the Account class used to model individual accounting items in
@@ -206,5 +206,6 @@ public:
              * returns false
     ------------------------------------------------------------------------*/
 };
+
 
 #endif // ACCOUNT_H
